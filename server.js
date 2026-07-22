@@ -16,7 +16,7 @@ const app = express();
 // cors make backend to interact with front end without any problem of security and other issues. it is a middleware that allows cross-origin requests from different domains.
 
 app.use(cors({
-    origin: ["http://localhost:3000", "https://opay-r2iu3mrz9-tplaban.vercel.app/"],
+    origin: ["http://localhost:3000", "https://opay-h913gbpj4-tplaban.vercel.app/"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type", "X-API-KEY"],
     credentials: true
