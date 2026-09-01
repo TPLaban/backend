@@ -12,6 +12,8 @@ dotenv.config();
 await connectDB();
 
 const app = express();
+app.use(express.json());
+
 
 // cors make backend to interact with front end without any problem of security and other issues. it is a middleware that allows cross-origin requests from different domains.
 
